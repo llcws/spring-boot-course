@@ -1,2 +1,27 @@
 ﻿server:
-  port: 8081
+  port: 8888
+
+#自定义配置
+my:
+  #心情语录
+  mood:
+    today: 周五
+    content: 心情不错
+    author: "小学生"
+
+  #功能开关
+  feature:
+    helloSwitch: true #true=开放接口，false=关闭接口
+    closeMsg: "该接口正在维护，10分钟后再来吧！" #关闭时的提示语
+
+
+
+zjl:
+  sms:
+    ccp:
+      serverIp: app.cloopen.com
+      port: 8883
+      accountSId: 2c94811c9860a9c4019917b3d8f81d1f
+      accountToken: 8846b0954a4f4c8288dfd4c249e206a8
+      appId: 2c94811c9860a9c4019917b3da651d26
+      templateId: 1
