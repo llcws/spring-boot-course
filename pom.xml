@@ -42,6 +42,7 @@
         <module>spring-boot-week10</module>
         <module>spring-boot-config1</module>
         <module>spring-boot-mp</module>
+        <module>spring-boot-exception</module>
     </modules>
     <scm>
         <connection>scm:git:git://github.com/username/repository.git</connection>
